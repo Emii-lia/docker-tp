@@ -1,0 +1,5 @@
+services:
+  hello:
+    image: data-tp
+    volumes:
+      - /tmp/data-tp:/workdir
