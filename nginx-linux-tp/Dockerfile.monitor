@@ -1,0 +1,6 @@
+FROM ubuntu:latest
+RUN apt update && \
+    apt install bash -y
+COPY monitor.sh /monitor.sh
+RUN chmod +x /monitor.sh
+CMD ["/monitor.sh"]
